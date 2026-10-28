@@ -1,1 +1,11 @@
-{"product": "xau", "version": "1.0.14", "minimum_version": "1.0.0", "force_update": false, "download_url": "https://github.com/yuan7867/aurora-xau-releases/releases/download/v1.0.14/Aurora_XAU_Trader.exe", "sha256": "7d0a4a004a743f48ff853ece4e9859e9502860b8718f46699684e1d166905633", "release_notes": ["v1.0.14: Smart filters ON by default for PAPER TRADING only (live trading unaffected)."]}
+{
+    "version":  "1.0.15",
+    "release_notes":  [
+                          "v1.0.15: remote strategy-config sync (paper filters via GitHub cloud file) + reverted live-lot multiplier."
+                      ],
+    "minimum_version":  "1.0.0",
+    "sha256":  "7e9a899194785c411f9bd7619d2488d6ee8e83a1aa606ff9980be53e812e553f",
+    "product":  "xau",
+    "download_url":  "https://github.com/yuan7867/aurora-xau-releases/releases/download/v1.0.15/Aurora_XAU_Trader.exe",
+    "force_update":  false
+}
