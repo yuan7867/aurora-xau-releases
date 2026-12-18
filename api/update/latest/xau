@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.15",
-    "release_notes":  [
-                          "v1.0.15: remote strategy-config sync (paper filters via GitHub cloud file) + reverted live-lot multiplier."
-                      ],
-    "minimum_version":  "1.0.0",
-    "sha256":  "7e9a899194785c411f9bd7619d2488d6ee8e83a1aa606ff9980be53e812e553f",
-    "product":  "xau",
-    "download_url":  "https://github.com/yuan7867/aurora-xau-releases/releases/download/v1.0.15/Aurora_XAU_Trader.exe",
-    "force_update":  false
+  "version": "1.0.16",
+  "release_notes": [
+    "v1.0.16: in-process snapshot uploader (no longer depends on Aurora_XAU_CloudSync.exe). GUI and --console-bot both upload every 5 min; remote_dir=\"auto\" isolates each host under snapshots/<hostname>; missing token/enabled/repo is logged loudly instead of failing silently."
+  ],
+  "minimum_version": "1.0.0",
+  "sha256": "9a2b0ebc78620a2592472cee5f48a24800224acfb0b658f4205e9830711b0ee4",
+  "product": "xau",
+  "download_url": "https://github.com/yuan7867/aurora-xau-releases/releases/download/v1.0.16/Aurora_XAU_Trader.exe",
+  "force_update": false
 }
