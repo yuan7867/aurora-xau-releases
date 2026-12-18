@@ -1,11 +1,11 @@
 {
-    "product":  "xau",
-    "version":  "1.0.18",
-    "minimum_version":  "1.0.0",
-    "force_update":  false,
-    "download_url":  "https://github.com/yuan7867/aurora-xau-releases/releases/download/v1.0.18/Aurora_XAU_Trader.exe",
-    "sha256":  "52ec986376da9b278e2cba1c5b5348864dde108ef6fc039b145603dfdf4dd0e2",
-    "release_notes":  [
-                          "v1.0.18: license 服务端可下发 cloud_sync（快照自动上传）；重启即生效，无需改本地配置"
-                      ]
+  "product": "xau",
+  "version": "1.0.18",
+  "minimum_version": "1.0.0",
+  "force_update": false,
+  "download_url": "https://github.com/yuan7867/aurora-xau-releases/releases/download/v1.0.18/Aurora_XAU_Trader.exe",
+  "sha256": "f5112d5e957b49bf81f1b67b1a7f7233eef0e57b5b2e33880b7ff70a277e687d",
+  "release_notes": [
+    "v1.0.18: license 服务端可下发 cloud_sync（快照自动上传）；重启即生效，无需改本地配置"
+  ]
 }
