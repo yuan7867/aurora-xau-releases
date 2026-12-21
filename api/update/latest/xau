@@ -1,11 +1,11 @@
 {
   "product": "xau",
-  "version": "1.0.19",
+  "version": "1.0.20",
   "minimum_version": "1.0.0",
   "force_update": false,
-  "download_url": "https://github.com/yuan7867/aurora-xau-releases/releases/download/v1.0.19/Aurora_XAU_Trader.exe",
-  "sha256": "0aa2add7a0d8d472bcc0d1745a8dc7438464281f2619b28cb8cf45fbbe289c97",
+  "download_url": "https://github.com/yuan7867/aurora-xau-releases/releases/download/v1.0.20/Aurora_XAU_Trader.exe",
+  "sha256": "5aec3094e8a8f7bb6994a067a9ee6119e7581c168a8396c6ae1f8d84650a5860",
   "release_notes": [
-    "Adds a 5-minute license heartbeat carrying cloud-sync status"
+    "Fixes the snapshot uploader turning itself back off; heartbeat now names the exact reason"
   ]
 }
