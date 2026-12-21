@@ -1,11 +1,11 @@
 {
   "product": "xau",
-  "version": "1.0.18",
+  "version": "1.0.19",
   "minimum_version": "1.0.0",
   "force_update": false,
-  "download_url": "https://github.com/yuan7867/aurora-xau-releases/releases/download/v1.0.18/Aurora_XAU_Trader.exe",
-  "sha256": "f5112d5e957b49bf81f1b67b1a7f7233eef0e57b5b2e33880b7ff70a277e687d",
+  "download_url": "https://github.com/yuan7867/aurora-xau-releases/releases/download/v1.0.19/Aurora_XAU_Trader.exe",
+  "sha256": "0aa2add7a0d8d472bcc0d1745a8dc7438464281f2619b28cb8cf45fbbe289c97",
   "release_notes": [
-    "v1.0.18: license 服务端可下发 cloud_sync（快照自动上传）；重启即生效，无需改本地配置"
+    "Adds a 5-minute license heartbeat carrying cloud-sync status"
   ]
 }
