@@ -1,11 +1,11 @@
 {
   "product": "xau",
-  "version": "1.0.21",
+  "version": "1.0.22",
   "minimum_version": "1.0.0",
   "force_update": false,
-  "download_url": "https://github.com/yuan7867/aurora-xau-releases/releases/download/v1.0.21/Aurora_XAU_Trader.exe",
-  "sha256": "f1d500b2420dbefc75e0d1bbe5dac7dc7b8597a0fd8373254cc6e4db8890582d",
+  "download_url": "https://github.com/yuan7867/aurora-xau-releases/releases/download/v1.0.22/Aurora_XAU_Trader.exe",
+  "sha256": "e87fb21129dba01351320ac3307d4f0d8f0e55fe4c606828e29a954015f4a9f6",
   "release_notes": [
-    "Uploader reads the bot's own config; heartbeat reports where the hand-off broke"
+    "Snapshot uploads no longer stop when another uploader holds the lock"
   ]
 }
