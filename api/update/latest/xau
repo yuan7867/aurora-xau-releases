@@ -1,11 +1,11 @@
 {
   "product": "xau",
-  "version": "1.0.22",
+  "version": "1.0.23",
   "minimum_version": "1.0.0",
   "force_update": false,
-  "download_url": "https://github.com/yuan7867/aurora-xau-releases/releases/download/v1.0.22/Aurora_XAU_Trader.exe",
-  "sha256": "e87fb21129dba01351320ac3307d4f0d8f0e55fe4c606828e29a954015f4a9f6",
+  "download_url": "https://github.com/yuan7867/aurora-xau-releases/releases/download/v1.0.23/Aurora_XAU_Trader.exe",
+  "sha256": "6171a17f66b741edc7525f797ecd4bcd6e37d272645aa48e5caa45aa182de1b6",
   "release_notes": [
-    "Snapshot uploads no longer stop when another uploader holds the lock"
+    "Paper-only A/B test: paper max layers capped at 3, brain uses real baskets only (live unchanged)"
   ]
 }
