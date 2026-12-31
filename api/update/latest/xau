@@ -1,11 +1,11 @@
 {
   "product": "xau",
-  "version": "1.0.23",
+  "version": "1.0.24",
   "minimum_version": "1.0.0",
   "force_update": false,
-  "download_url": "https://github.com/yuan7867/aurora-xau-releases/releases/download/v1.0.23/Aurora_XAU_Trader.exe",
-  "sha256": "6171a17f66b741edc7525f797ecd4bcd6e37d272645aa48e5caa45aa182de1b6",
+  "download_url": "https://github.com/yuan7867/aurora-xau-releases/releases/download/v1.0.24/Aurora_XAU_Trader.exe",
+  "sha256": "b6868e90b050354a25048bdc57983ef97d9468ae8723f6a74c859fbe1028e872",
   "release_notes": [
-    "Paper-only A/B test: paper max layers capped at 3, brain uses real baskets only (live unchanged)"
+    "Retire paper max-layers=3 experiment (PAPER_MAX_LAYERS=0). Live trading logic and parameters unchanged."
   ]
 }
