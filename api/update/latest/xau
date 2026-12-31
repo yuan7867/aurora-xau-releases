@@ -1,11 +1,11 @@
 {
   "product": "xau",
-  "version": "1.0.25",
+  "version": "1.0.26",
   "minimum_version": "1.0.0",
   "force_update": false,
-  "download_url": "https://github.com/yuan7867/aurora-xau-releases/releases/download/v1.0.25/Aurora_XAU_Trader.exe",
-  "sha256": "e4cf7bdce74f05adc7842524a5074344e6efac24327a93b75ccad3cb39e8b706",
+  "download_url": "https://github.com/yuan7867/aurora-xau-releases/releases/download/v1.0.26/Aurora_XAU_Trader.exe",
+  "sha256": "14f6446f3c809f598d76c4ad607a4bb98257a064c851d70a02d3b0556bf84610",
   "release_notes": [
-    "Paper-only Plan A experiment: entry pullback 400pt / EMA buffer 0 + multi-layer scaled TP (6 USC min, 1.2 per 0.01 lot, lock >=4). Paper closed records include opened_at. Live trading logic and parameters unchanged."
+    "Dashboard GUI: Live Log docked at bottom of window (always visible without scrolling), own scrollbar, Expand/Collapse button (13/26 lines), tighter metric/detail spacing. Trading and paper logic unchanged from 1.0.25."
   ]
 }
