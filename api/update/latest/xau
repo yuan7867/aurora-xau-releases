@@ -1,11 +1,11 @@
 {
   "product": "xau",
-  "version": "1.0.24",
+  "version": "1.0.25",
   "minimum_version": "1.0.0",
   "force_update": false,
-  "download_url": "https://github.com/yuan7867/aurora-xau-releases/releases/download/v1.0.24/Aurora_XAU_Trader.exe",
-  "sha256": "b6868e90b050354a25048bdc57983ef97d9468ae8723f6a74c859fbe1028e872",
+  "download_url": "https://github.com/yuan7867/aurora-xau-releases/releases/download/v1.0.25/Aurora_XAU_Trader.exe",
+  "sha256": "e4cf7bdce74f05adc7842524a5074344e6efac24327a93b75ccad3cb39e8b706",
   "release_notes": [
-    "Retire paper max-layers=3 experiment (PAPER_MAX_LAYERS=0). Live trading logic and parameters unchanged."
+    "Paper-only Plan A experiment: entry pullback 400pt / EMA buffer 0 + multi-layer scaled TP (6 USC min, 1.2 per 0.01 lot, lock >=4). Paper closed records include opened_at. Live trading logic and parameters unchanged."
   ]
 }
