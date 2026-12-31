@@ -1,10 +1,1 @@
-{
-  "version": "1.0.15",
-  "comment": "Cloud strategy overrides for PAPER TRADING filters only. Live trading parameters are never read from this file. Edit this file and the live bot picks it up on next restart.",
-  "strategy": {
-    "BLOCKED_HOURS_UTC": [19, 22],
-    "MAX_ATR_POINTS_FOR_NEW_ENTRY": 0,
-    "BUY_LOT_MULTIPLIER": 0.5,
-    "SELL_LOT_MULTIPLIER": 1.0
-  }
-}
+{"updated_at":"2027-01-01T05:50:00+08:00","strategy":{"SELL_LOT_MULTIPLIER":1.0,"MAX_ATR_POINTS_FOR_NEW_ENTRY":0,"BLOCKED_HOURS_UTC":[],"BUY_LOT_MULTIPLIER":1.0},"version":"1.0.25"}
